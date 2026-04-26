@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.media.MediaView?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.gui.Controller_Hard">
+   <children>
+      <Button fx:id="returnToMenu" contentDisplay="GRAPHIC_ONLY" layoutX="762.0" layoutY="928.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#returnToMenu" prefHeight="100.0" prefWidth="400.0" style="-fx-background-color: transparent;" text="Return to Main Menu">
+         <graphic>
+            <ImageView fitHeight="100.0" fitWidth="400.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@returntomenubtn.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Label fx:id="finalScoreLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="1.0" layoutY="540.0" prefHeight="105.0" prefWidth="1920.0" text="Label">
+         <font>
+            <Font size="96.0" />
+         </font>
+      </Label>
+      <MediaView fx:id="Outro" fitHeight="1080.0" fitWidth="1920.0" />
+      <ImageView fitHeight="1080.0" fitWidth="1920.0" layoutX="1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@HardMapFull.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="myShop" fitHeight="306.0" fitWidth="628.0" layoutX="1279.0" layoutY="-15.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Shop.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="myScore" layoutX="78.0" layoutY="70.0" text="Score">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Label fx:id="myLanes" layoutX="80.0" layoutY="145.0" text="Lanes">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Label fx:id="myPhase" layoutX="81.0" layoutY="227.0" text="Phase">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Label fx:id="myResources" layoutX="76.0" layoutY="2.0" text="Resources">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Label fx:id="myTurn" layoutX="81.0" layoutY="301.0" text="Turn">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Button fx:id="PiercingCannon" contentDisplay="GRAPHIC_ONLY" layoutX="1350.0" layoutY="97.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#pcp" onMouseEntered="#resize" onMouseExited="#resizepc" prefHeight="127.0" prefWidth="105.0" style="-fx-background-color: Transparent;" text="PiercingCannon">
+         <graphic>
+            <ImageView fitHeight="127.0" fitWidth="105.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Anti-Titan%20Shell.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="SniperCannon" contentDisplay="GRAPHIC_ONLY" layoutX="1472.0" layoutY="97.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#sp" onMouseEntered="#resize" onMouseExited="#resizesc" prefHeight="127.0" prefWidth="105.0" style="-fx-background-color: Transparent;" text="SniperCannon">
+         <graphic>
+            <ImageView fitHeight="125.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Long%20Range%20Spear.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="VolleySpreadCannon" contentDisplay="GRAPHIC_ONLY" layoutX="1592.0" layoutY="96.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#vsc" onMouseEntered="#resize" onMouseExited="#resizevsp" prefHeight="127.0" prefWidth="105.0" style="-fx-background-color: Transparent;" text="Button">
+         <graphic>
+            <ImageView fitHeight="125.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Wall%20Spread%20Cannon.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <Button fx:id="WallTrap" contentDisplay="GRAPHIC_ONLY" layoutX="1716.0" layoutY="96.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#wt" onMouseEntered="#resize" onMouseExited="#resizewt" prefHeight="127.0" prefWidth="105.0" style="-fx-background-color: Transparent;" text="Button">
+         <graphic>
+            <ImageView fitHeight="125.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Proximity%20Trap.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="742.0" layoutY="216.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="SniperLabel4" layoutX="392.0" layoutY="454.0" rotate="-51.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="SniperLabel5" layoutX="277.0" layoutY="677.0" rotate="-51.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="SniperLabel2" layoutX="541.0" layoutY="178.0" rotate="-51.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="SniperLabel3" layoutX="472.0" layoutY="300.0" rotate="-51.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="SniperLabel1" layoutX="590.0" layoutY="72.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="PiercingLabel4" layoutX="439.0" layoutY="522.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="PiercingLabel5" layoutX="330.0" layoutY="768.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="PiercingLabel2" layoutX="564.0" layoutY="231.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="PiercingLabel3" layoutX="514.0" layoutY="357.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="PiercingLabel1" layoutX="611.0" layoutY="130.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolleyLabel3" layoutX="562.0" layoutY="596.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolleyLabel5" layoutX="289.0" layoutY="1029.0" rotate="-51.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolleyLabel1" layoutX="650.0" layoutY="330.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolleyLabel2" layoutX="611.0" layoutY="448.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="VolleyLabel4" layoutX="494.0" layoutY="809.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="WallTrapLabel4" layoutX="449.0" layoutY="711.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="WallTrapLabel5" layoutX="351.0" layoutY="960.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="WallTrapLabel2" layoutX="580.0" layoutY="386.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="WallTrapLabel3" layoutX="526.0" layoutY="524.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="WallTrapLabel1" layoutX="619.0" layoutY="273.0" text="00">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <ProgressBar fx:id="WallHP_5" layoutX="98.0" layoutY="726.0" prefWidth="200.0" progress="1.0" rotate="-61.0" />
+      <ProgressBar fx:id="WallHP_4" layoutX="233.0" layoutY="497.0" prefHeight="14.0" prefWidth="183.0" progress="1.0" rotate="-61.0" scaleX="0.9" />
+      <ProgressBar fx:id="WallHP_3" layoutX="354.0" layoutY="314.0" prefHeight="14.0" prefWidth="143.0" progress="1.0" rotate="-61.0" />
+      <ProgressBar fx:id="WallHP_1" layoutX="515.0" layoutY="87.0" prefHeight="14.0" prefWidth="78.0" progress="1.0" rotate="-60.0" />
+      <ProgressBar fx:id="WallHP_2" layoutX="451.0" layoutY="181.0" prefHeight="2.0" prefWidth="100.0" progress="1.0" rotate="-60.0" />
+      <Label fx:id="dangerLevel_3" layoutX="752.0" layoutY="515.0" text="00" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="dangerLevel_1" layoutX="817.0" layoutY="266.0" text="00" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="dangerLevel_2" layoutX="797.0" layoutY="375.0" text="00" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="dangerLevel_4" layoutX="714.0" layoutY="698.0" text="00" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="dangerLevel_5" layoutX="663.0" layoutY="935.0" text="00" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="24.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="LaneSelector1" layoutX="1473.0" layoutY="61.0" mnemonicParsing="false" onAction="#selectLane" text="1" textFill="#fff200">
+         <font>
+            <Font size="17.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="LaneSelector" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="LaneSelector3" layoutX="1620.0" layoutY="61.0" mnemonicParsing="false" onAction="#selectLane" text="3" textFill="#fff200" toggleGroup="$LaneSelector">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="LaneSelector2" layoutX="1545.0" layoutY="61.0" mnemonicParsing="false" onAction="#selectLane" text="2" textFill="#fff200" toggleGroup="$LaneSelector">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="LaneSelector5" layoutX="1770.0" layoutY="60.0" mnemonicParsing="false" onAction="#selectLane" text="5" textFill="#fff200" toggleGroup="$LaneSelector">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="LaneSelector4" layoutX="1697.0" layoutY="60.0" mnemonicParsing="false" onAction="#selectLane" text="4" textFill="#fff200" toggleGroup="$LaneSelector">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </RadioButton>
+      <Button fx:id="PassTurn" contentDisplay="GRAPHIC_ONLY" layoutX="1519.0" layoutY="224.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#passturn" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: transparent;" text="Pass Ya Fa2ir">
+         <graphic>
+            <ImageView fitHeight="30.0" fitWidth="130.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@passturnbtn.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+      <ImageView fitHeight="67.0" fitWidth="65.0" layoutX="10.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@money-bag.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
